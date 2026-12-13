@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-abyss-deep: #010812;
+  --color-abyss-navy: #020C1B;
+  --color-abyss-mid: #061E38;
+  --color-ocean-teal: #0A5C75;
+  --color-bio-teal: #009999;
+  --color-living-coral: #E87A70;
+  --color-reef-amber: #F4A261;
+  --color-pearl: #F8F9FA;
+}
+
+@layer base {
+  html {
+    background-color: #020C1B;
+    color: #F8F9FA;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.glass-surface {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.glass-surface-subtle {
+  background: rgba(6, 30, 56, 0.55);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes reefPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+.animate-reef-pulse {
+  animation: reefPulse 2.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-reef-pulse {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

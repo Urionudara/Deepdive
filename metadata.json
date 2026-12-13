@@ -1,0 +1,6 @@
+{
+  "name": "Deep Dive Australia",
+  "description": "Luxury scuba diving expeditions, PADI & SSI certifications, and Great Barrier Reef charters departing Cairns, Australia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
